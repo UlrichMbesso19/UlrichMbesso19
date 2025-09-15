@@ -15,7 +15,7 @@ Here, you’ll find some of my projects, experiments, and open-source contributi
 
 ## 📊 My GitHub Stats  
 
-![Ulrich's GitHub stats](https://github-readme-stats.vercel.app/api?username=ulrichmbess19&show_icons=true&theme=radical)  
+![Ulrich's GitHub stats](https://github-readme-stats.vercel.app/api?username=ulrichmbesso19&show_icons=true&theme=radical)  
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ulrichmbesso19&layout=compact&theme=radical)  
 
