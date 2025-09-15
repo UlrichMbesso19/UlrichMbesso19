@@ -1,16 +1,27 @@
-## Hi there 👋
+# 👋 Hi, I’m Ulrich Mbesso  
 
-<!--
-**UlrichMbesso19/UlrichMbesso19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile! 🚀  
+I’m passionate about software development and new technologies.  
+Here, you’ll find some of my projects, experiments, and open-source contributions.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 About Me
+- 💻 Fullstack Developer  
+- 🌐 Interested in **APIs, Cloud, Node.js, Spring Boot, etc.**  
+- 📖 Always learning and exploring new skills  
+
+---
+
+## 📊 My GitHub Stats  
+
+![Ulrich's GitHub stats](https://github-readme-stats.vercel.app/api?username=ulrichmbess19o&show_icons=true&theme=radical)  
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ulrichmbesso19&layout=compact&theme=radical)  
+
+---
+
+## 📫 Contact Me
+- ✉️ Email: **ulrichmbesso2@gmail.com**  
+
+✨ Thanks for visiting my profile! Feel free to explore my repositories and collaborate.
